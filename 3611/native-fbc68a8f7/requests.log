@@ -1,0 +1,62 @@
+# Desktop -> logproxy -> Server request lines (UTC, METHOD path?query -> status).
+# Verbatim from the proxy log; only GET /v1/connection/identity polling lines are omitted (99 of 144).
+# Lines starting with '#' are section markers written at the time each step began.
+# Setup (connect, start space Support Desk)
+2027-01-02T09:58:28Z GET /v1/server-info -> 200
+2027-01-02T09:58:28Z GET /health/live -> 200
+2027-01-02T09:58:28Z GET /v1/access/me -> 503
+2027-01-02T09:58:28Z GET /v1/capabilities -> 200
+2027-01-02T09:58:28Z GET /v1/scopes/default -> 200
+2027-01-02T09:58:28Z GET /v1/scopes/scp_6wjzw0kk2mkk3x90y1w36pendg -> 200
+2027-01-02T09:58:28Z POST /v1/stats -> 200
+2027-01-02T09:58:42Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T09:58:43Z GET /v1/scopes?limit=50&query=Support&query_field=title -> 200
+2027-01-02T09:58:48Z GET /v1/scopes/scp_2yw0yfhs3s5kzdaedmmkwa9fjw -> 200
+2027-01-02T09:58:48Z POST /v1/stats -> 200
+# Scenario 1 (en): open switcher, Load more
+2027-01-02T09:58:57Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T09:59:21Z GET /v1/scopes?limit=50&cursor=eyJhZnRlciI6InNjcF83Y20zeTg5YXJ4YW50YjUwcjM2ZXBwYXB4dCIsImNvbnRleHRfZGlnZXN0IjoiYTZkZDI4OTFjNzdmMmFiOTY1MWQ0ZTUzYzUzNzc3ZWMyNmIyN2Y0MWUzMDhhMjY1NDU2NDRjZGEyOWJiZTYwNyIsImV4cGlyZXNfYXQiOjE3OTg4ODc1MzcsInZlcnNpb24iOjN9.I1c14xSQ_nWxjhd7f3P-Vg3riLL_uL-T89C9nHKovGw -> 200
+# Scenario 2 (en): search Release
+2027-01-02T09:59:35Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T09:59:36Z GET /v1/scopes?limit=50&query=Release&query_field=title -> 200
+# Scenario 3 (en): keyboard-select page-2 Release Assistant
+2027-01-02T09:59:57Z GET /v1/scopes/scp_7rznffak994x3ka4xksjs9v059 -> 200
+2027-01-02T09:59:57Z POST /v1/stats -> 200
+# Scenario 4 (en): record memory and read back
+2027-01-02T10:00:04Z POST /v1/atomic-memory/list -> 200
+2027-01-02T10:00:14Z POST /v1/memory/remember -> 200
+2027-01-02T10:00:14Z POST /v1/atomic-memory/list -> 200
+2027-01-02T10:00:14Z GET /v1/scopes/scp_7rznffak994x3ka4xksjs9v059/artifacts/atomic-memory/art_f1effd01a62341f287f6338637ee7f30/revisions/1 -> 200
+# Scenario 6 (en): Esc with search text, then language switch and 中文 start-space reset
+2027-01-02T10:00:38Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T10:00:39Z GET /v1/scopes?limit=50&query=Support&query_field=title -> 200
+2027-01-02T10:00:58Z POST /v1/stats -> 200
+2027-01-02T10:01:00Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T10:01:01Z GET /v1/scopes?limit=50&query=Support&query_field=title -> 200
+2027-01-02T10:01:03Z GET /v1/scopes/scp_2yw0yfhs3s5kzdaedmmkwa9fjw -> 200
+2027-01-02T10:01:03Z POST /v1/stats -> 200
+# Scenario 5 (zh): open switcher, search Release
+2027-01-02T10:01:10Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T10:01:12Z GET /v1/scopes?limit=50&query=Release&query_field=title -> 200
+# Scenario 5 (zh): keyboard-select page-2 Release Assistant
+2027-01-02T10:01:21Z GET /v1/scopes/scp_7rznffak994x3ka4xksjs9v059 -> 200
+2027-01-02T10:01:21Z POST /v1/stats -> 200
+2027-01-02T10:01:30Z POST /v1/atomic-memory/list -> 200
+# Scenario 6 (zh): Memories readback, Esc with search text
+2027-01-02T10:01:32Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T10:01:34Z GET /v1/scopes?limit=50&query=Support&query_field=title -> 200
+# Scenario 7 (zh IME): probe, composed fa'bu, Esc
+2027-01-02T10:02:34Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T10:02:36Z GET /v1/scopes?limit=50&query=fa%27bu&query_field=title -> 200
+# Scenario 7 (zh IME): composed support (no case-sensitive match), Esc
+2027-01-02T10:03:19Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T10:03:21Z GET /v1/scopes?limit=50&query=support&query_field=title -> 200
+# Scenario 7 (zh IME): composing upport
+2027-01-02T10:03:47Z GET /v1/scopes?limit=50 -> 200
+2027-01-02T10:03:49Z GET /v1/scopes?limit=50&query=upport&query_field=title -> 200
+# Scenario 7 (zh IME): first Enter (confirms composition)
+2027-01-02T10:04:01Z GET /v1/scopes?limit=50&query=upport&query_field=title -> 200
+# Scenario 7 (zh IME): second Enter (selects)
+2027-01-02T10:04:16Z GET /v1/scopes/scp_2yw0yfhs3s5kzdaedmmkwa9fjw -> 200
+2027-01-02T10:04:16Z POST /v1/atomic-memory/list -> 200
+2027-01-02T10:04:19Z POST /v1/stats -> 200

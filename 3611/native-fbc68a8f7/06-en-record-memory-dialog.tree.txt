@@ -1,0 +1,29 @@
+App=powercontext-desktop (pid 82505)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	4 scroll area
+		5 HTML content PowerContext Desktop
+			655 text 0 memories
+			656 container Record a new memory
+				657 container
+					658 heading Record a new memory
+					659 button Close memory entry
+					660 description list
+						661 text Service name
+						662 text Evidence local
+						663 text Service address
+						664 container http://127.0.0.1:61082/
+							665 text http://127.0.0.1:61082/
+						666 text Current space
+						667 container, Text: Release Assistant scp_7rznffak994x3ka4xksjs9v059
+					668 text Memory content
+					669 text entry area (settable) Memory content Release train leaves Friday, Secondary Actions: show writing tools
+						672 text Release train leaves Friday
+					670 button Cancel
+					671 button Save to current space
+	1 close button
+	2 full screen button, Secondary Actions: zoom the window
+	3 minimize button
+
+The focused UI element is 669 text entry area (settable) Memory content Release train leaves Friday, Secondary Actions: show writing tools.

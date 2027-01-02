@@ -1,0 +1,59 @@
+App=powercontext-desktop (pid 82505)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	4 scroll area
+		5 HTML content PowerContext Desktop
+			799 link Skip to main content
+				800 text Skip to main content
+			801 container
+				802 text PowerContext
+				803 text DESKTOP
+				804 container Navigation
+					805 button Home
+					806 button Memories
+					807 button Services & Agents
+				808 button Settings
+			809 container Current connection and exact Scope
+				810 pop up button Current service: Evidence local, Connection available
+				811 pop up button Current memory space: Release Assistant
+			812 container
+				813 heading Memories
+				814 heading Memories
+				698 text 1 memory
+				815 container Search memories
+					816 container
+						817 text Search memories
+						818 text field (settable) Search memories
+					819 combo box (settable) Status, Value: All statuses
+					820 button Record memory
+				821 container Memories
+					822 button Release train leaves Friday
+				823 container Memory details
+					824 container
+						825 heading Memory details
+						826 button Expand details
+						827 button Close details
+					828 container
+						829 container
+							830 heading Memory content
+							831 text Release train leaves Friday
+							832 button Copy content
+							833 button Edit
+							834 button Forget
+							835 heading Memory sources
+							836 content list
+								837 container, Value: content · src_0f512191f0fe40419070c3c1a7108677
+									838 list marker, Value: •
+									839 text content · src_0f512191f0fe40419070c3c1a7108677
+							840 button Revision details
+						841 container
+							842 heading Basic information
+							843 description list
+								844 text Status
+								845 text In use
+	1 close button
+	2 full screen button, Secondary Actions: zoom the window
+	3 minimize button
+
+The focused UI element is 811 pop up button Current memory space: Release Assistant.

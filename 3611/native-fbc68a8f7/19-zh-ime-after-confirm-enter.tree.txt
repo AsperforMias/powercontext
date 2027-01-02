@@ -1,0 +1,26 @@
+App=powercontext-desktop (pid 82505)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	4 scroll area
+		5 HTML content PowerContext Desktop
+			1242 text 1 条记忆
+			1516 menu 当前记忆空间: Release Assistant
+				1517 container
+					1518 text 按名称搜索空间
+					1519 text field (settable) 按名称搜索空间, Value: upport
+				1520 container 匹配的空间
+					1583 menu item Support Desk scp_2yw0yfhs3s5kzdaedmmkwa9fjw, Value: 0
+				1584 splitter
+				1585 container 当前空间
+					1586 menu item Release Assistant scp_7rznffak994x3ka4xksjs9v059, Value: 1
+				1573 splitter
+				1574 menu item 按 ID 选择空间
+				1575 splitter
+				1576 menu item 重命名当前空间
+				1577 menu item 创建记忆空间
+	1 close button
+	2 full screen button, Secondary Actions: zoom the window
+	3 minimize button
+
+The focused UI element is 1519 text field (settable) 按名称搜索空间, Value: upport.

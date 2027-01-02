@@ -1,0 +1,59 @@
+App=powercontext-desktop (pid 82505)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	4 scroll area
+		5 HTML content PowerContext Desktop
+			683 link Skip to main content
+				684 text Skip to main content
+			685 container
+				686 text PowerContext
+				687 text DESKTOP
+				688 container Navigation
+					689 button Home
+					690 button Memories
+					691 button Services & Agents
+				692 button Settings
+			693 container Current connection and exact Scope
+				694 pop up button Current service: Evidence local, Connection available
+				695 pop up button Current memory space: Release Assistant
+			673 container
+				696 heading Memories
+				697 heading Memories
+				698 text 1 memory
+				699 container Search memories
+					700 container
+						701 text Search memories
+						702 text field (settable) Search memories
+					703 combo box (settable) Status, Value: All statuses
+					704 button Record memory
+				705 container Memories
+					706 button Release train leaves Friday
+				707 container Memory details
+					708 container
+						709 heading Memory details
+						710 button Expand details
+						711 button Close details
+					712 container
+						713 container
+							714 heading Memory content
+							715 text Release train leaves Friday
+							716 button Copy content
+							717 button Edit
+							718 button Forget
+							719 heading Memory sources
+							720 content list
+								721 container, Value: content · src_0f512191f0fe40419070c3c1a7108677
+									722 list marker, Value: •
+									723 text content · src_0f512191f0fe40419070c3c1a7108677
+							724 button Revision details
+						725 container
+							726 heading Basic information
+							727 description list
+								728 text Status
+								729 text In use
+	1 close button
+	2 full screen button, Secondary Actions: zoom the window
+	3 minimize button
+
+The focused UI element is 704 button Record memory.

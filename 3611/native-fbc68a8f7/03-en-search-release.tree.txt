@@ -1,0 +1,26 @@
+App=powercontext-desktop (pid 82505)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	4 scroll area
+		5 HTML content PowerContext Desktop
+			514 menu Current memory space: Support Desk
+				515 container
+					516 text Search spaces by title
+					517 text field (settable) Search spaces by title, Value: Release
+				518 container Matching spaces
+					579 menu item Release Assistant scp_1fex3qhyerpbmg8th9yf6jyxmt, Value: 0
+					580 menu item Release Assistant scp_7rznffak994x3ka4xksjs9v059, Value: 0
+				576 splitter
+				577 container Current space
+					578 menu item Support Desk scp_2yw0yfhs3s5kzdaedmmkwa9fjw, Value: 1
+				570 splitter
+				571 menu item Select space by ID
+				572 splitter
+				573 menu item Rename current space
+				574 menu item Create memory space
+	1 close button
+	2 full screen button, Secondary Actions: zoom the window
+	3 minimize button
+
+The focused UI element is 517 text field (settable) Search spaces by title, Value: Release.

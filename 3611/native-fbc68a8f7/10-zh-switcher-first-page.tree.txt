@@ -1,0 +1,72 @@
+App=powercontext-desktop (pid 82505)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	4 scroll area
+		5 HTML content PowerContext Desktop
+			1101 menu 当前记忆空间: Support Desk
+				1102 container
+					1103 text 按名称搜索空间
+					1104 text field (settable) 按名称搜索空间
+				1105 container 记忆空间
+					1106 menu item Workspace 39 scp_03fkge1yg9k2yg5bjps1d921xb, Value: 0
+					1107 menu item Workspace 38 scp_03fnn1g08xehbg17dh4hasx3qn, Value: 0
+					1108 menu item Workspace 01 scp_0fga15msz9dw0g3b5yeznkxwyj, Value: 0
+					1109 menu item Workspace 03 scp_0jv3qafb7asrpznneej4a6ftj0, Value: 0
+					1110 menu item Workspace 49 scp_0pkfqxasmfzwxvsdkb0n2whtf2, Value: 0
+					1111 menu item Workspace 47 scp_0qhx32yy6yb3egbj7na88rbm8m, Value: 0
+					1112 menu item Workspace 35 scp_14bbpd5cz8gj8nyaxa7brg0bdc, Value: 0
+					1113 menu item Workspace 19 scp_1c88c2581pmav8w9aayex137et, Value: 0
+					1114 menu item Workspace 12 scp_1dwvjx5madyrmhn40eww4jabtq, Value: 0
+					1115 menu item Workspace 23 scp_1e2zyw3anbxgn9ydp2xv7n56dg, Value: 0
+					1116 menu item Release Assistant scp_1fex3qhyerpbmg8th9yf6jyxmt, Value: 0
+					1117 menu item Workspace 15 scp_1j71a091g2my4x0g6vyrnfvg08, Value: 0
+					1118 menu item Workspace 29 scp_1m9qj7ppxr9rd2gpa80k9776bt, Value: 0
+					1119 menu item Workspace 08 scp_1vdpgbeszq13zdckk11f5qh9ft, Value: 0
+					1120 menu item Workspace 31 scp_2fg7rm876w80anpjhqbr42x2bt, Value: 0
+					1121 menu item Workspace 17 scp_2g15bj3p4qg90nes74e8xb93w8, Value: 0
+					1122 menu item Workspace 06 scp_2gajhmxp826kzca6jr6eacm7aj, Value: 0
+					1123 menu item Workspace 07 scp_2r4nd35wx13t9e02fw42f5mr8k, Value: 0
+					1124 menu item Workspace 48 scp_2rmvgnhq0md55jxbf0f8mz8qax, Value: 0
+					1125 menu item Workspace 40 scp_2xg5sp3rcrm1q6nwtftcy4ckav, Value: 0
+					1126 menu item Support Desk scp_2yw0yfhs3s5kzdaedmmkwa9fjw, Value: 1
+					1127 menu item Workspace 26 scp_35yt6qtqy7dahexy5s7vkbp5xs, Value: 0
+					1128 menu item Workspace 21 scp_36bdhbvjawmjhdbfv1tqn6y7yd, Value: 0
+					1129 menu item Workspace 32 scp_3cb9x5bc8z8bhdjf6xbm9p84rq, Value: 0
+					1130 menu item Workspace 10 scp_3xbms8h1ts0cratsn26r5hz3p4, Value: 0
+					1131 menu item Workspace 45 scp_3xknyh43m4drbdxk0xkwd3qj4n, Value: 0
+					1132 menu item Workspace 24 scp_40hy1wv6vvge713wntx854hdrf, Value: 0
+					1133 menu item Workspace 46 scp_41j120hdg31y5wskhnh12c9ez9, Value: 0
+					1134 menu item Workspace 05 scp_471qg7fesx2b2hgs00eeqfz5ap, Value: 0
+					1135 menu item Workspace 14 scp_47v4qsyxt77ty5e75a45bv57xx, Value: 0
+					1136 menu item Workspace 34 scp_4bedwkfgr2yyq1ersah77kxf0m, Value: 0
+					1137 menu item Workspace 09 scp_4j8xm5pdbxdwfyxz3a85906k90, Value: 0
+					1138 menu item Workspace 33 scp_4j907f5x9c52d74m0h768wfy2c, Value: 0
+					1139 menu item Workspace 36 scp_4m8jbs9wggp9my1y19w6cdz7br, Value: 0
+					1140 menu item Workspace 57 scp_4z7y7p46xr9kg03sm6gn3hk5jh, Value: 0
+					1141 menu item Workspace 42 scp_5e5n9aht3vsmjzze594pxqrntn, Value: 0
+					1142 menu item Workspace 44 scp_5gx3gm2402h8h7zsa366a2d4p5, Value: 0
+					1143 menu item Workspace 56 scp_5jcen2fxfnxm1ry1vrs480d8c9, Value: 0
+					1144 menu item Workspace 51 scp_5pby7mbdspr8h3ftram2v85j2j, Value: 0
+					1145 menu item Workspace 04 scp_5pcmzb7e5rjfq8xfnkenr0p7tb, Value: 0
+					1146 menu item Workspace 28 scp_64nmkmqd8s1ajvdeeh54aahm3e, Value: 0
+					1147 menu item Workspace 30 scp_6dnat667z8kc79h98330p3qmvq, Value: 0
+					1148 menu item Workspace 11 scp_6dy3tdzfj549s9aeyasfvjwrc0, Value: 0
+					1149 menu item Workspace 52 scp_6p6d413297z8kd8ta9abxewm8q, Value: 0
+					1150 menu item Workspace 22 scp_6qsg544ebdfy58rh24jm7v7grg, Value: 0
+					1151 menu item Workspace 54 scp_6qskbe24ts6y30ay74g0h9vzgp, Value: 0
+					1152 menu item Default scp_6wjzw0kk2mkk3x90y1w36pendg, Value: 0
+					1153 menu item Workspace 41 scp_73gb1ddejdfypv03pvxw9bh3dg, Value: 0
+					1154 menu item Workspace 43 scp_76kc6p10fjd0aa5pwgk660vs8n, Value: 0
+					1155 menu item Workspace 13 scp_7cm3y89arxantb50r36eppapxt, Value: 0
+				1156 menu item 加载更多空间
+				1157 splitter
+				1158 menu item 按 ID 选择空间
+				1159 splitter
+				1160 menu item 重命名当前空间
+				1161 menu item 创建记忆空间
+	1 close button
+	2 full screen button, Secondary Actions: zoom the window
+	3 minimize button
+
+The focused UI element is 1104 text field (settable) 按名称搜索空间.
