@@ -1,0 +1,79 @@
+App=powercontext-desktop (pid 82971)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	1 scroll area
+		2 HTML content PowerContext Desktop
+			578 menu Current memory space: Support Desk
+				579 container
+					580 text Search spaces by title
+					581 text field (settable) Search spaces by title
+				582 container Memory spaces
+					583 menu item Workspace 11 scp_03w81772an1fvw1h7ek59vtndt, Value: 0
+					584 menu item Workspace 36 scp_06ch2tje00fxp2q2kehmms5t0k, Value: 0
+					585 menu item Workspace 13 scp_06fhp8gm8kej0yg5kdpgemnvb7, Value: 0
+					586 menu item Workspace 41 scp_0btfz36hxz2s6251tkkwj5v9jp, Value: 0
+					587 menu item Workspace 43 scp_0q9009bjsxmrk81awsk1gmqgf4, Value: 0
+					588 menu item Workspace 31 scp_18zkrz4chqejps04kj8ftyxfgd, Value: 0
+					589 menu item Workspace 28 scp_1d26vphvwhnz4e8wedf2y4p8vy, Value: 0
+					590 menu item Workspace 06 scp_1zxpd03w2hhj8z77pp2fxvyekm, Value: 0
+					591 menu item Workspace 02 scp_20nvtpsyv7gw87djebgaaftn41, Value: 0
+					592 menu item Workspace 15 scp_240mwz616qpffepjftxf96cghb, Value: 0
+					593 menu item Release Assistant scp_2g0074hgvwnxj4kte788w7d7t7, Value: 0
+					594 menu item Workspace 46 scp_2kt3kt846x2zeb803m6sg94wt3, Value: 0
+					595 menu item Workspace 40 scp_2n0xbzg3nh2f9b1qgxaefha762, Value: 0
+					596 menu item Workspace 26 scp_2s1ypf85pyntycsemp804mgpsp, Value: 0
+					597 menu item Workspace 10 scp_2t4k1p7fga76wzmymv4m121zs4, Value: 0
+					598 menu item Workspace 48 scp_2x1gbacv07cweje1jyse9yrb39, Value: 0
+					599 menu item Workspace 33 scp_2x4msqp7ba07e4vj1p59vbhsd2, Value: 0
+					600 menu item Workspace 35 scp_391m7xmye5r2dnz6dkx62w5r4c, Value: 0
+					601 menu item Workspace 54 scp_3g49nx17p9p03jbxkmj7rb8eq7, Value: 0
+					602 menu item Workspace 04 scp_3gvjzegf46028y9xkp71marwgz, Value: 0
+					603 menu item Support Desk scp_3kgxj4dv1nf3qsqh60xg24teqb, Value: 1
+					604 menu item Workspace 08 scp_3q0t67hnaskjnxewxncsnf67n8, Value: 0
+					605 menu item Workspace 34 scp_3rmttm97gcft60dg5zc7r8f3cq, Value: 0
+					606 menu item Workspace 05 scp_3v0bnf06x7rqsprz49bezrxgxk, Value: 0
+					607 menu item Workspace 24 scp_3vtdsagdqkrzng3rvsn47jy7d0, Value: 0
+					608 menu item Workspace 16 scp_40565bmag3fbt9frfx2gycs6t5, Value: 0
+					609 menu item Workspace 38 scp_46mvr71pq46jtb7x0ge77tpd2q, Value: 0
+					610 menu item Workspace 37 scp_495hxjs9qb5ztxk555arcx0rcz, Value: 0
+					611 menu item Workspace 01 scp_4969v1njcfa8vtz1jczs5zhhty, Value: 0
+					612 menu item Workspace 45 scp_4c4k9pacnvdwxrxmhp8cwew2a7, Value: 0
+					613 menu item Workspace 14 scp_4e6we0hvk8dyst28mbh47es1c8, Value: 0
+					614 menu item Workspace 27 scp_4pgx9fh12rcrxfs1xp2rng5j3h, Value: 0
+					615 menu item Workspace 39 scp_4rx3tpm26q97fvvkhf4jxvw4vs, Value: 0
+					616 menu item Workspace 49 scp_50kz0q1yrtye1wcbsj7gtvfrg6, Value: 0
+					617 menu item Workspace 50 scp_513dhz7ty5g7tktcwncsgcsvj4, Value: 0
+					618 menu item Workspace 57 scp_51gxqjw6rwp2gb9jnkfpt76hbd, Value: 0
+					619 menu item Workspace 12 scp_52k0a803k9xz976408hrk3gyak, Value: 0
+					620 menu item Workspace 20 scp_53wtwfecp4j17mtxp41grmgx5s, Value: 0
+					621 menu item Workspace 22 scp_5a98p1chvxje528e3vfvxtrpxb, Value: 0
+					622 menu item Workspace 17 scp_5b3xes9a84yt1krfmm6wkz69md, Value: 0
+					623 menu item Workspace 55 scp_5f0x35s9snst2jgrna48vbbdj8, Value: 0
+					624 menu item Workspace 23 scp_5fdrje15pqtxjmk4qq9xktdc6j, Value: 0
+					625 menu item Workspace 47 scp_5q22p6snxpj8p7amgp4ed1q093, Value: 0
+					626 menu item Workspace 52 scp_68ykqvnpjv09vn11a4ktvke298, Value: 0
+					627 menu item Workspace 18 scp_69t1akxeh6c793jgs3xyf2qd2g, Value: 0
+					628 menu item Workspace 09 scp_6azvd4tsxw3shs32bjst92zqvn, Value: 0
+					629 menu item Workspace 30 scp_6grftdwh40aaenremffha2kgsp, Value: 0
+					630 menu item Workspace 42 scp_7117w3z6s5ec87wnwvjdv6xcrs, Value: 0
+					631 menu item Workspace 32 scp_75x8zfbss8r4btj4jnmz5q8k92, Value: 0
+					632 menu item Workspace 03 scp_78fpcez56m5ase8tb4520p4m9e, Value: 0
+					639 menu item Workspace 07 scp_7d0j28egmcnegdj0yhez6x1a0w, Value: 0
+					640 menu item Default scp_7fqwjpgmavhft5n2pd9jgy34s9, Value: 0
+					641 menu item Workspace 19 scp_7k4jgrgz657qbjcvhczxpex3pt, Value: 0
+					642 menu item Workspace 51 scp_7nxzkk9x6t25rcv14qyn3d4sm8, Value: 0
+					643 menu item Workspace 21 scp_7sghex14bvdz7gc6rk87wee89p, Value: 0
+					644 menu item Workspace 25 scp_7sk8axpebqzfmbt3nt13kt43gr, Value: 0
+					645 menu item Release Assistant scp_7tr1cxvc50mcze36p2pg2hjbkx, Value: 0
+					646 menu item Workspace 29 scp_7x353pkfjgk2fvbcrcye9c6ynh, Value: 0
+				634 splitter
+				635 menu item Select space by ID
+				636 splitter
+				637 menu item Rename current space
+				638 menu item Create memory space
+	41 close button
+	42 full screen button, Secondary Actions: zoom the window
+	43 minimize button
+
+The focused UI element is 639 menu item Workspace 07 scp_7d0j28egmcnegdj0yhez6x1a0w, Value: 0.

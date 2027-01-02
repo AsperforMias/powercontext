@@ -1,0 +1,36 @@
+App=powercontext-desktop (pid 82971)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	1 scroll area
+		2 HTML content PowerContext Desktop
+			1519 link 跳到主要内容
+				1520 text 跳到主要内容
+			1521 container
+				1522 text PowerContext
+				1523 text DESKTOP
+				1524 container 导航菜单
+					1525 button 首页
+					1526 button 记忆
+					1527 button 服务与 Agent
+				1528 button 设置
+			1529 container 当前连接与精确 Scope
+				1530 pop up button 当前服务: Evidence local, 连接可用
+				1531 pop up button 当前记忆空间: Release Assistant
+			1532 container
+				1533 heading 记忆
+				1584 heading 记忆
+				1585 text 1 条记忆
+				1586 container 搜索记忆
+					1587 container
+						1588 text 搜索记忆
+						1589 text field (settable) 搜索记忆
+					1590 combo box (settable) 状态, Value: 全部状态
+					1591 button 录入记忆
+				1592 container 记忆
+					1593 button Release train leaves Friday
+	41 close button
+	42 full screen button, Secondary Actions: zoom the window
+	43 minimize button
+
+The focused UI element is 1533 heading 记忆.

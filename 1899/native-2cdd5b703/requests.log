@@ -1,0 +1,144 @@
+# requests.log — PR #3711 (closes #1899) native Desktop evidence, lane hk1899
+#
+# Part 1: every line written by logproxy.py (127.0.0.1:56301 -> Server 127.0.0.1:55431), verbatim and complete.
+# The Desktop connection "Evidence local" pointed at the proxy, so these are the Desktop's requests.
+# Exceptions, not Desktop traffic: 2027-01-02T01:18:22Z GET /health/live is my curl checking the restarted proxy.
+# Lines starting with "#" in Part 1 are written by the proxy itself when it pauses (SIGSTOP) or resumes
+# (SIGCONT) the real Server process. A request line is written when its upstream response arrives, so a
+# request that arrived during a pause is logged at the SIGCONT time.
+# Seeding and readback curls went straight to 55431 and are not in Part 1.
+# The proxy was restarted once at 01:18:22Z (the pause-on-request version); the file was appended across both runs.
+#
+# Part 2: operator timeline (my own markers, in a separate file during the run).
+# Part 3: the Server's own access log (transport.request.completed) for search_memory and
+#         get_artifact_revision, trimmed to timestamp (local -0800 = UTC-8), operation, outcome and status.
+#
+# ===== Part 1: proxy log =====
+2027-01-02T01:14:17Z GET /v1/server-info -> 200
+2027-01-02T01:14:17Z GET /health/live -> 200
+2027-01-02T01:14:17Z GET /v1/access/me -> 503
+2027-01-02T01:14:17Z GET /v1/capabilities -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:17Z GET /v1/scopes/default -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:17Z GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:17Z POST /v1/stats -> 200
+2027-01-02T01:14:17Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:29Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:29Z GET /v1/connection/identity -> 200
+2027-01-02T01:14:29Z POST /v1/atomic-memory/list -> 200
+2027-01-02T01:14:29Z GET /v1/connection/identity -> 200
+2027-01-02T01:15:23Z GET /v1/connection/identity -> upstream-unavailable (ConnectionRefusedError)
+2027-01-02T01:17:59Z GET /v1/connection/identity -> 200
+2027-01-02T01:17:59Z GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n -> 200
+2027-01-02T01:17:59Z GET /v1/connection/identity -> 200
+2027-01-02T01:17:59Z GET /v1/connection/identity -> 200
+2027-01-02T01:17:59Z GET /v1/connection/identity -> 200
+2027-01-02T01:17:59Z POST /v1/atomic-memory/list -> 200
+2027-01-02T01:17:59Z GET /v1/connection/identity -> 200
+2027-01-02T01:18:22Z GET /health/live -> 200
+2027-01-02T01:18:38Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:18:38Z SIGSTOP Server pid 19790 on arrival of POST /v1/memory/search; SIGCONT in 18s
+# 2027-01-02T01:18:56Z SIGCONT Server pid 19790
+2027-01-02T01:18:56Z GET /v1/connection/identity -> 200
+2027-01-02T01:18:56Z POST /v1/memory/search -> 200
+2027-01-02T01:19:10Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:19:10Z SIGSTOP Server pid 19790 on arrival of POST /v1/memory/search; SIGCONT in 18s
+# 2027-01-02T01:19:28Z SIGCONT Server pid 19790
+2027-01-02T01:19:28Z GET /v1/connection/identity -> 200
+2027-01-02T01:19:28Z POST /v1/memory/search -> 200
+2027-01-02T01:19:58Z GET /v1/connection/identity -> 200
+2027-01-02T01:19:58Z POST /v1/memory/search -> 200
+2027-01-02T01:19:58Z GET /v1/connection/identity -> 200
+2027-01-02T01:20:13Z GET /v1/connection/identity -> 200
+2027-01-02T01:20:13Z POST /v1/atomic-memory/list -> 200
+2027-01-02T01:20:13Z GET /v1/connection/identity -> 200
+2027-01-02T01:20:13Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:20:13Z SIGSTOP Server pid 19790 on arrival of POST /v1/memory/search; SIGCONT in 18s
+# 2027-01-02T01:20:31Z SIGCONT Server pid 19790
+2027-01-02T01:20:31Z GET /v1/connection/identity -> 200
+2027-01-02T01:20:31Z POST /v1/memory/search -> 200
+2027-01-02T01:20:42Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:20:42Z SIGSTOP Server pid 19790 on arrival of POST /v1/memory/search; SIGCONT in 6s
+# 2027-01-02T01:20:48Z SIGCONT Server pid 19790
+2027-01-02T01:20:48Z POST /v1/memory/search -> 200
+2027-01-02T01:20:48Z GET /v1/connection/identity -> 200
+2027-01-02T01:21:03Z GET /v1/connection/identity -> 200
+2027-01-02T01:21:03Z POST /v1/atomic-memory/list -> 200
+2027-01-02T01:21:03Z GET /v1/connection/identity -> 200
+2027-01-02T01:21:15Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:21:15Z SIGSTOP Server pid 19790 on arrival of GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n/artifacts/atomic-memory/art_c2a4b292e16a4188b72e81105b0b3d0f/revisions/3; SIGCONT in 18s
+# 2027-01-02T01:21:33Z SIGCONT Server pid 19790
+2027-01-02T01:21:33Z GET /v1/connection/identity -> 200
+2027-01-02T01:21:33Z GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n/artifacts/atomic-memory/art_c2a4b292e16a4188b72e81105b0b3d0f/revisions/3 -> 200
+2027-01-02T01:21:41Z GET /v1/connection/identity -> 200
+2027-01-02T01:21:41Z GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n/artifacts/atomic-memory/art_c2a4b292e16a4188b72e81105b0b3d0f/revisions/3 -> 200
+2027-01-02T01:21:41Z GET /v1/connection/identity -> 200
+2027-01-02T01:22:22Z GET /v1/connection/identity -> 200
+2027-01-02T01:22:22Z GET /v1/connection/identity -> 200
+2027-01-02T01:22:22Z POST /v1/atomic-memory/list -> 200
+2027-01-02T01:22:22Z GET /v1/connection/identity -> 200
+2027-01-02T01:22:30Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:22:30Z SIGSTOP Server pid 19790 on arrival of POST /v1/memory/search; SIGCONT in 18s
+# 2027-01-02T01:22:48Z SIGCONT Server pid 19790
+2027-01-02T01:22:48Z GET /v1/connection/identity -> 200
+2027-01-02T01:22:48Z POST /v1/memory/search -> 200
+2027-01-02T01:23:04Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:23:04Z SIGSTOP Server pid 19790 on arrival of POST /v1/memory/search; SIGCONT in 6s
+# 2027-01-02T01:23:10Z SIGCONT Server pid 19790
+2027-01-02T01:23:10Z POST /v1/memory/search -> 200
+2027-01-02T01:23:10Z GET /v1/connection/identity -> 200
+2027-01-02T01:23:29Z GET /v1/connection/identity -> 200
+# 2027-01-02T01:23:29Z SIGSTOP Server pid 19790 on arrival of GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n/artifacts/atomic-memory/art_c2a4b292e16a4188b72e81105b0b3d0f/revisions/4; SIGCONT in 18s
+# 2027-01-02T01:23:47Z SIGCONT Server pid 19790
+2027-01-02T01:23:47Z GET /v1/connection/identity -> 200
+2027-01-02T01:23:47Z GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n/artifacts/atomic-memory/art_c2a4b292e16a4188b72e81105b0b3d0f/revisions/4 -> 200
+2027-01-02T01:23:55Z GET /v1/connection/identity -> 200
+2027-01-02T01:23:55Z GET /v1/scopes/scp_3e5ycq97ftwehqk5n09gxxpr9n/artifacts/atomic-memory/art_c2a4b292e16a4188b72e81105b0b3d0f/revisions/4 -> 200
+2027-01-02T01:23:55Z GET /v1/connection/identity -> 200
+# ===== Part 2: operator timeline =====
+# 2027-01-02T01:14:37Z server stopped (SIGTERM)
+# 2027-01-02T01:17:59Z server restarted (pid 19790)
+# 2027-01-02T01:18:22Z proxy restarted with pause-on-request support (unarmed)
+# 2027-01-02T01:18:38Z armed: SIGSTOP Server on POST /v1/memory/search, SIGCONT after 18s
+# 2027-01-02T01:19:58Z disarmed; Server running normally (restored)
+# 2027-01-02T01:19:58Z scenario 3 burst: 4 concurrent coordinate clicks on Retry search
+# 2027-01-02T01:20:12Z scenario 3b setup: armed 18s pause; edit query to 'Friday sync' to get a failed search
+# 2027-01-02T01:20:42Z scenario 3b: armed 6s pause (shorter than the 15s Desktop timeout, the retry succeeds late); clicking Retry search 5 times
+# 2027-01-02T01:20:50Z disarmed
+# 2027-01-02T01:21:05Z revision 4 written directly to the Server (port 55431, not via proxy)
+# 2027-01-02T01:21:15Z armed: SIGSTOP Server on GET .../revisions/<n>, SIGCONT after 18s; opening the row
+# 2027-01-02T01:21:41Z disarmed (Server running); clicking Retry memory read
+# 2027-01-02T01:22:22Z UI language switched to 简体中文
+# 2027-01-02T01:22:30Z zh scenario 1: armed 18s pause on POST /v1/memory/search; searching 'cancelled'
+# 2027-01-02T01:23:04Z zh scenario 3: armed 6s pause (retry succeeds late); clicking 重试搜索 5 times
+# 2027-01-02T01:23:12Z disarmed
+# 2027-01-02T01:23:21Z revision 5 written directly to the Server (port 55431, not via proxy)
+# 2027-01-02T01:23:29Z zh scenario 4: armed 18s pause on GET .../revisions/<n>; opening the search result row (revision 4)
+# 2027-01-02T01:23:55Z disarmed; zh scenario 5: clicking 重试读取记忆
+# 2027-01-02T01:25:09Z teardown: Desktop process already exited; stopping proxy and Server
+# ===== Part 3: Server access log (search_memory, get_artifact_revision) =====
+# 17:12:17 = my seed readback of revision 3; 17:22:02 = English readback (revisions 1-4); 17:24:08 = 中文 readback (revisions 4, 5). All other lines are Desktop requests.
+2027-01-01T17:12:17-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:18:56-0800 operation="search_memory" outcome="success" status_code=200
+2027-01-01T17:19:28-0800 operation="search_memory" outcome="success" status_code=200
+2027-01-01T17:19:58-0800 operation="search_memory" outcome="success" status_code=200
+2027-01-01T17:20:31-0800 operation="search_memory" outcome="success" status_code=200
+2027-01-01T17:20:48-0800 operation="search_memory" outcome="success" status_code=200
+2027-01-01T17:21:33-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:21:41-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:22:02-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:22:02-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:22:02-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:22:02-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:22:48-0800 operation="search_memory" outcome="success" status_code=200
+2027-01-01T17:23:10-0800 operation="search_memory" outcome="success" status_code=200
+2027-01-01T17:23:47-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:23:55-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:24:08-0800 operation="get_artifact_revision" outcome="success" status_code=200
+2027-01-01T17:24:08-0800 operation="get_artifact_revision" outcome="success" status_code=200

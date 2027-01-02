@@ -1,0 +1,75 @@
+App=powercontext-desktop (pid 82971)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	1 scroll area
+		2 HTML content PowerContext Desktop
+			778 link Skip to main content
+				779 text Skip to main content
+			780 container
+				781 text PowerContext
+				782 text DESKTOP
+				783 container Navigation
+					784 button Home
+					785 button Memories
+					786 button Services & Agents
+				787 button Settings
+			788 container Current connection and exact Scope
+				789 pop up button Current service: Evidence local, Connection available
+				790 pop up button Current memory space: Release Assistant
+			791 container
+				792 heading Home
+				793 heading Space overview
+				815 container Memory overview
+					816 heading Memory overview
+					817 description list
+						818 text Active
+						819 text 0
+						820 text Inactive
+						821 text 0
+				822 container Usage performance
+					823 container
+						824 heading Usage performance
+						825 combo box (settable) Statistics period, Value: Last 30 days
+					826 description list
+						827 text Token reduction
+						828 container, Text: No estimate yet Comparable samples 0 / 0
+						829 text Recall hits
+						830 text 0
+						831 text Active days
+						832 text 0
+					833 container Activity
+						834 heading Activity
+						835 text No preparation requests in this period.
+					836 description list
+						837 text Exact scope
+						838 text scp_7tr1cxvc50mcze36p2pg2hjbkx
+						839 text Covered dates
+						840 text 2026-12-04 – 2027-01-02 UTC
+						841 text Snapshot time
+						842 text Jan 2, 2027 at 12:56:27 AM UTC
+				795 container Agent connections
+					796 container
+						797 heading Agent connections
+						798 button Refresh
+						799 button Connect another Agent
+					800 container Codex
+						801 container
+							802 heading Codex
+							803 text Default configuration
+						804 container, Text: Codex Agent management unavailable
+						805 text Check your Desktop installation or use the setup prompt in your current session.
+						806 button Get setup prompt for Codex
+					807 container MiniMax Code
+						808 container
+							809 heading MiniMax Code
+							810 text Default configuration
+						811 container, Text: MiniMax Code Agent management unavailable
+						812 text Check your Desktop installation or use the setup prompt in your current session.
+						813 button Get setup prompt for MiniMax Code
+					814 text For other clients, choose “Connect another Agent” to get a tailored prompt.
+	41 close button
+	42 full screen button, Secondary Actions: zoom the window
+	43 minimize button
+
+The focused UI element is 790 pop up button Current memory space: Release Assistant.

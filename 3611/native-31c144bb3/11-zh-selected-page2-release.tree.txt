@@ -1,0 +1,75 @@
+App=powercontext-desktop (pid 82971)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	1 scroll area
+		2 HTML content PowerContext Desktop
+			1519 link 跳到主要内容
+				1520 text 跳到主要内容
+			1521 container
+				1522 text PowerContext
+				1523 text DESKTOP
+				1524 container 导航菜单
+					1525 button 首页
+					1526 button 记忆
+					1527 button 服务与 Agent
+				1528 button 设置
+			1529 container 当前连接与精确 Scope
+				1530 pop up button 当前服务: Evidence local, 连接可用
+				1531 pop up button 当前记忆空间: Release Assistant
+			1532 container
+				1533 heading 首页
+				1534 heading 空间概览
+				1556 container 记忆概况
+					1557 heading 记忆概况
+					1558 description list
+						1559 text 使用中
+						1560 text 1
+						1561 text 已停用
+						1562 text 0
+				1563 container 使用成效
+					1564 container
+						1565 heading 使用成效
+						1566 combo box (settable) 统计周期, Value: 最近30天
+					1567 description list
+						1568 text Token 节约
+						1569 container, Text: 暂无估算 可比较样本 0 / 0
+						1570 text 召回命中
+						1571 text 0
+						1572 text 活跃天数
+						1573 text 0
+					1574 container 活跃情况
+						1575 heading 活跃情况
+						1576 text 当前周期没有准备请求。
+					1577 description list
+						1578 text 精确空间
+						1579 text scp_7tr1cxvc50mcze36p2pg2hjbkx
+						1580 text 覆盖日期
+						1581 text 2026-12-04 – 2027-01-02 UTC
+						1582 text 快照时间
+						1583 text 2027年1月2日 00:59:13 UTC
+				1536 container Agent 接入
+					1537 container
+						1538 heading Agent 接入
+						1539 button 刷新
+						1540 button 接入其他 Agent
+					1541 container Codex
+						1542 container
+							1543 heading Codex
+							1544 text 默认配置
+						1545 container, Text: Codex Agent 管理不可用
+						1546 text 请检查 Desktop 安装，或在当前会话中使用接入提示词。
+						1547 button 获取接入提示词 · Codex
+					1548 container MiniMax Code
+						1549 container
+							1550 heading MiniMax Code
+							1551 text 默认配置
+						1552 container, Text: MiniMax Code Agent 管理不可用
+						1553 text 请检查 Desktop 安装，或在当前会话中使用接入提示词。
+						1554 button 获取接入提示词 · MiniMax Code
+					1555 text 使用其他客户端？选择「接入其他 Agent」获取专属提示词。
+	41 close button
+	42 full screen button, Secondary Actions: zoom the window
+	43 minimize button
+
+The focused UI element is 1531 pop up button 当前记忆空间: Release Assistant.

@@ -1,0 +1,63 @@
+App=powercontext-desktop (pid 82971)
+Window: "PowerContext Desktop", App: powercontext-desktop.
+
+0 standard window PowerContext Desktop
+	1 scroll area
+		2 HTML content PowerContext Desktop
+			880 link Skip to main content
+				881 text Skip to main content
+			882 container
+				883 text PowerContext
+				884 text DESKTOP
+				885 container Navigation
+					886 button Home
+					887 button Memories
+					888 button Services & Agents
+				889 button Settings
+			890 container Current connection and exact Scope
+				891 pop up button Current service: Evidence local, Connection available
+				892 pop up button Current memory space: Release Assistant
+			870 container
+				893 heading Memories
+				894 heading Memories
+				895 text 1 memory
+				896 container Search memories
+					897 container
+						898 text Search memories
+						899 text field (settable) Search memories
+					900 combo box (settable) Status, Value: All statuses
+					901 button Record memory
+				902 container Memories
+					903 button Release train leaves Friday
+				904 container Memory details
+					905 container
+						906 heading Memory details
+						907 button Expand details
+						908 button Close details
+					909 container
+						910 container
+							911 heading Memory content
+							912 text Release train leaves Friday
+							913 button Copy content
+							914 button Edit
+							915 button Forget
+							916 heading Memory sources
+							917 content list
+								918 container, Value: content · src_825547c9d1a545f4ae4786702059f250
+									919 list marker, Value: •
+									920 text content · src_825547c9d1a545f4ae4786702059f250
+							921 button Revision details
+						922 container
+							923 heading Basic information
+							924 description list
+								925 text Status
+								926 text In use
+				927 container Notifications (F8)
+					928 container
+						929 text Saved 1 memory to the current space
+						930 button Close notification
+	41 close button
+	42 full screen button, Secondary Actions: zoom the window
+	43 minimize button
+
+The focused UI element is 901 button Record memory.
